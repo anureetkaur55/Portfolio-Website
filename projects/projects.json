@@ -90,13 +90,13 @@
     }
   },
   {
-    "name": "AI Voice Assistant",
-    "desc": "AI-powered voice assistant built with Python featuring speech recognition, text-to-speech, web automation, and AI integration.",
+    "name": "NYRA AI Voice Assistant",
+    "desc": "Nyra, an AI-powered Voice Assistant that combines speech recognition, AI, and modern web development into one interactive application.",
     "image": "voiceassistant",
     "category": "ai",
     "links": {
-      "view": "#",
-      "code": "https://github.com/anureetkaur55/Voice-Assistant"
+      "view": "https://nyra-voice-assistant.onrender.com/",
+      "code": "https://github.com/anureetkaur55/Nyra---Voice-Assistant"
     }
   },
   {

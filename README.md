@@ -1,7 +1,9 @@
 # Anureet Kaur | Developer Portfolio
 
 LIVE : https://portfolio-website-zeta-puce-78.vercel.app
+
 GITHUB : https://github.com/anureetkaur55
+
 LINKEDIN : https://www.linkedin.com/in/anureet-kaur-grewal
 
 ---

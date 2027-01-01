@@ -1,411 +1,768 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="anureet kaur, portfolio, anureet, personal portfolio lifecodes, portfolio design, portfolio website, personal portfolio" />
-    <meta name="description" content="Welcome to Anureet's Portfolio. Python Developer. Frontend designer." />
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <!-- Favicon -->
-    <link id='favicon' rel="shortcut icon" href="./assets/images/favicon.png" type="image/x-png">
-    <title>Portfolio | Anureet Kaur</title>
-</head>
-<body oncontextmenu="return false">
-
-<!-- pre loader -->
-<!-- <div class="loader-container">
-  <img draggable="false" src="./assets/images/preloader.gif" alt="">
-</div> -->
-
-<!-- navbar starts -->
-<header>
-  <a href="/" class="logo">
-  <span>Anureet Kaur</span>
-</a>
-
-        <div id="menu" class="fas fa-bars"></div>
-        <nav class="navbar">
-            <ul>
-            <li><a class="active" href="#home">Home</a></li>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Anureet Kaur | Python and Frontend Developer, AI and Robotics</title>
+    <meta
+      name="description"
+      content="Portfolio of Anureet Kaur, a Python and frontend developer studying Robotics and Artificial Intelligence at CGC University. AI and software engineering projects."
+    />
+    <link
+      rel="canonical"
+      href="https://portfolio-website-zeta-puce-78.vercel.app/"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://portfolio-website-zeta-puce-78.vercel.app/"
+    />
+    <meta property="og:title" content="Anureet Kaur, developer portfolio" />
+    <meta
+      property="og:description"
+      content="Python, frontend and AI projects by a Robotics and AI student at CGC University."
+    />
+    <meta
+      property="og:image"
+      content="https://portfolio-website-zeta-puce-78.vercel.app/assets/img/og.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Anureet Kaur, Python and frontend developer"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/assets/img/favicon-64.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/assets/img/favicon-180.png" />
+    <link
+      rel="preload"
+      href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/assets/fonts/instrument-sans-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="/assets/css/site.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Anureet Kaur",
+        "url": "https://portfolio-website-zeta-puce-78.vercel.app/",
+        "image": "https://portfolio-website-zeta-puce-78.vercel.app/assets/img/portrait-960.webp",
+        "jobTitle": "Python and Frontend Developer",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "CGC University, Mohali"
+        },
+        "knowsAbout": [
+          "Python",
+          "Frontend development",
+          "Artificial intelligence",
+          "Robotics"
+        ],
+        "sameAs": [
+          "https://github.com/anureetkaur55",
+          "https://www.linkedin.com/in/anureet-kaur-grewal/",
+          "https://www.youtube.com/@codewithanu55"
+        ]
+      }
+    </script>
+    <script type="module" src="/assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top stage-dark">
+      <div class="wrap bar">
+        <a class="brand" href="#home">Anureet Kaur</a>
+        <nav id="nav" aria-label="Main">
+          <ul>
+            <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#work">Work</a></li>
+            <li><a href="#projects">Projects</a></li>
             <li><a href="#experience">Experience</a></li>
+            <li><a href="#achievements">Achievements</a></li>
             <li><a href="#contact">Contact</a></li>
-            </ul>
+          </ul>
         </nav>
-</header>
-<!-- navbar ends -->
-
-
-<!-- hero section starts -->
-<section class="home" id="home">
-    <div id="particles-js"></div>
-
-    <div class="content">
-    <h2>Hi There,<br/> I'm Anureet Kaur </h2>
-    <p>i am into <span class="typing-text"></span></p>
-    <a href="#about" class="btn"><span>About Me</span>
-      <i class="fas fa-arrow-circle-down"></i>
-    </a>
-    <div class="socials">
-        <ul class="social-icons">
-          <li><a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/anureet-kaur-grewal/" target="_blank"><i class="fab fa-linkedin"></i></a></li> 
-          <li><a class="github" aria-label="GitHub" href="https://github.com/anureetkaur55" target="_blank"><i class="fab fa-github"></i></a></li>
-          <li><a class="telegram" aria-label="Telegram" href="https://t.me/Grewal_55" target="_blank"><i class="fab fa-telegram-plane"></i></a></li>
-          <li><a class="instagram" aria-label="Instagram" href="https://www.instagram.com/anureet.kaur_55"><i class="fab fa-instagram" target="_blank"></i></a></li>
-        </ul>
+        <div class="tools">
+          <a
+            href="https://github.com/anureetkaur55"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/anureet-kaur-grewal/"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+          <button
+            type="button"
+            id="theme"
+            class="quiet"
+            aria-label="Switch colour theme"
+          >
+            <span aria-hidden="true">&#9680;</span>
+          </button>
+          <button
+            type="button"
+            id="menu"
+            class="quiet"
+            aria-expanded="false"
+            aria-controls="nav"
+          >
+            Menu
+          </button>
+        </div>
       </div>
-    </div>
-<div class="image">
-    <img draggable="false" class="tilt" src="./assets/images/hero.png" alt="">
-</div>
-</section>
-<!-- hero section ends -->
-
-
-<!-- about section starts -->
-<section class="about" id="about">
-    <h2 class="heading"><i class="fas fa-user-alt"></i> About <span>Me</span></h2>
-    
-    <div class="row">
-
-    <div class="image-gallery">
-      <img draggable="false" class="tilt" src="./assets/images/profile1.jpg" alt="">
-      <img draggable="false" class="tilt active" src="./assets/images/profile2.jpg" alt="">
-      <img draggable="false" class="tilt" src="./assets/images/profile3.jpg" alt="">
-    </div>
-    <div class="content">
-        <h3>I'm Anureet Kaur</h3>
-        <span class="tag">Python and Frontend Developer</span>
-        
-        <p>I am a Python and Frontend developer based in Mohali, India. 
-          I am pursuing Robotics and Artificial Intelligence undergraduation from CGC University.
-          I am very passionate about improving my coding skills & developing applications & websites.
-          I build Websites using Python.
-          Working for myself to improve my skills.
-          Love to build different ai controllers.</p>
-        
-        <div class="box-container">
-            <!-- <div class="box">
-              <p><span> age: </span> 18</p>
-              <p><span> phone : </span> +91 XXX-XXX-XXXX</p>
-            </div> -->
-            <div class="box">
-              <p><span> email : </span> grewalanu42@gmail.com</p>
-              <p><span> place : </span> Mohali, India - 140307</p>
+    </header>
+    <main id="main">
+      <section id="home" class="hero stage-dark" aria-labelledby="hero-title">
+        <canvas
+          id="scene"
+          role="img"
+          aria-label="Three interlocking silver rings around a glass core"
+        ></canvas>
+        <div class="wrap hero-inner">
+          <h1 id="hero-title">
+            <span class="hello">Hi, I'm</span> <span class="name">Anureet</span>
+            <span class="name">Kaur</span>
+          </h1>
+          <div class="hero-copy">
+            <p class="headline">
+              Building intelligent experiences at the intersection of AI,
+              software engineering and creativity.
+            </p>
+            <p class="intro">
+              I study Robotics and Artificial Intelligence at CGC University,
+              Mohali, and build with Python and the web.
+            </p>
+            <p class="actions">
+              <a class="btn solid" href="#projects">View projects</a
+              ><a class="btn" href="#contact">Let's connect</a>
+            </p>
+            <p class="social">
+              <a
+                href="https://github.com/anureetkaur55"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              ><a
+                href="https://www.linkedin.com/in/anureet-kaur-grewal/"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn</a
+              ><a
+                href="https://www.youtube.com/@codewithanu55"
+                target="_blank"
+                rel="noopener"
+                >YouTube</a
+              >
+            </p>
+          </div>
+          <button type="button" id="motion" aria-pressed="false" hidden>
+            Pause motion
+          </button>
+        </div>
+      </section>
+      <section id="about" class="wrap split" aria-labelledby="about-title">
+        <div>
+          <h2 id="about-title">About</h2>
+          <p>
+            I started with Python: command-line tools such as a library system
+            and an ATM simulator, then a voice assistant. From there I moved to
+            the web, so the things I build have an interface people can use.
+          </p>
+          <p>
+            Recent work connects the two with AI, such as a study app where four
+            agents work from your own notes, and a sensor project on
+            drinking-water quality.
+          </p>
+          <p>
+            Outside coursework I've coordinated a technical club, joined
+            hackathons including Smart India Hackathon, and worked with student
+            developer communities.
+          </p>
+          <p class="actions">
+            <a
+              class="btn"
+              href="https://acrobat.adobe.com/id/urn:aaid:sc:AP:3b8a9fad-afa8-46db-ba92-a3be3e26313c"
+              target="_blank"
+              rel="noopener"
+              >Read my r&eacute;sum&eacute;</a
+            >
+          </p>
+          <ol class="journey" aria-label="Development journey">
+            <li>
+              <b>2025</b
+              ><span
+                >Began B.Tech in Robotics and AI, started self-employed Python
+                work, joined Smart India Hackathon and interned at
+                Snestron.</span
+              >
+            </li>
+            <li>
+              <b>2026</b
+              ><span
+                >Added frontend work, hackathons, a second internship and campus
+                community roles.</span
+              >
+            </li>
+          </ol>
+        </div>
+        <div class="portraits">
+          <figure class="frame" data-tilt="9">
+            <img
+              src="/assets/img/portrait-960.webp"
+              srcset="
+                /assets/img/portrait-480.webp 480w,
+                /assets/img/portrait-960.webp 960w
+              "
+              sizes="(max-width: 860px) 80vw, 380px"
+              width="960"
+              height="1200"
+              alt="Anureet Kaur in a navy blazer and white shirt"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="photo aside">
+            <img
+              src="/assets/img/laptop-900.webp"
+              srcset="
+                /assets/img/laptop-480.webp 480w,
+                /assets/img/laptop-900.webp 900w
+              "
+              sizes="(max-width: 860px) 100vw, 440px"
+              width="900"
+              height="1151"
+              alt="Anureet working on a laptop"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+      <section id="skills" class="wrap" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <p class="lede">Each skill links to a project that uses it.</p>
+        <div class="skill-grid">
+          <div class="skill-group">
+            <h3>Programming</h3>
+            <ul>
+              <li>
+                <span class="skill">Python</span
+                ><span class="proof"
+                  ><a href="#project/ai-study-buddy">AI Study Buddy</a>,
+                  <a href="#project/gesture-control"
+                    >Gesture Control AI</a
+                  ></span
+                >
+              </li>
+              <li>
+                <span class="skill">JavaScript</span
+                ><span class="proof"
+                  ><a href="#project/filesure-cin-checker"
+                    >FileSure CIN Checker</a
+                  >, <a href="#project/nyra">Nyra voice assistant</a></span
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <ul>
+              <li>
+                <span class="skill">HTML and CSS</span
+                ><span class="proof"
+                  ><a href="#project/caretrack">CareTrack</a>,
+                  <a href="#project/virtual-electrical-lab"
+                    >Virtual Electrical Lab</a
+                  ></span
+                >
+              </li>
+              <li>
+                <span class="skill">React</span
+                ><span class="proof"
+                  ><a href="#project/filesure-cin-checker"
+                    >FileSure CIN Checker</a
+                  ></span
+                >
+              </li>
+              <li>
+                <span class="skill">Tailwind CSS</span
+                ><span class="proof"
+                  ><a href="#project/filesure-cin-checker"
+                    >FileSure CIN Checker</a
+                  ></span
+                >
+              </li>
+              <li>
+                <span class="skill">Vite and Vitest</span
+                ><span class="proof"
+                  ><a href="#project/filesure-cin-checker"
+                    >FileSure CIN Checker</a
+                  ></span
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Backend and data</h3>
+            <ul>
+              <li>
+                <span class="skill">FastAPI</span
+                ><span class="proof"
+                  ><a href="#project/ai-study-buddy">AI Study Buddy</a></span
+                >
+              </li>
+              <li>
+                <span class="skill">Node.js</span
+                ><span class="proof"
+                  ><a href="#project/nyra">Nyra voice assistant</a></span
+                >
+              </li>
+              <li>
+                <span class="skill">Express and MongoDB</span
+                ><span class="proof"
+                  ><a href="#project/caretrack">CareTrack</a></span
+                >
+              </li>
+              <li>
+                <span class="skill">REST APIs</span
+                ><span class="proof"
+                  ><a href="#project/ai-study-buddy">AI Study Buddy</a>,
+                  <a href="#project/nyra">Nyra voice assistant</a></span
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>AI and hardware</h3>
+            <ul>
+              <li>
+                <span class="skill">Multi-agent systems</span
+                ><span class="proof"
+                  ><a href="#project/ai-study-buddy">AI Study Buddy</a></span
+                >
+              </li>
+              <li>
+                <span class="skill">LLM APIs</span
+                ><span class="proof"
+                  ><a href="#project/ai-study-buddy">AI Study Buddy</a>,
+                  <a href="#project/nyra">Nyra voice assistant</a></span
+                >
+              </li>
+              <li>
+                <span class="skill">Computer vision (OpenCV, MediaPipe)</span
+                ><span class="proof"
+                  ><a href="#project/gesture-control"
+                    >Gesture Control AI</a
+                  ></span
+                >
+              </li>
+              <li>
+                <span class="skill">Speech interfaces</span
+                ><span class="proof"
+                  ><a href="#project/nyra">Nyra voice assistant</a></span
+                >
+              </li>
+              <li>
+                <span class="skill">ESP32 and sensors</span
+                ><span class="proof"
+                  ><a href="#project/water-early-warning"
+                    >Water early-warning system</a
+                  ></span
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="note">
+          Day to day: Git, GitHub, VS Code, API integration and deployment.
+        </p>
+      </section>
+      <section
+        id="projects"
+        class="stage-dark"
+        aria-labelledby="projects-title"
+      >
+        <div class="wrap">
+          <h2 id="projects-title">Projects</h2>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" data-filter="all" aria-pressed="true">
+              All</button
+            ><button type="button" data-filter="frontend" aria-pressed="false">
+              Frontend</button
+            ><button type="button" data-filter="fullstack" aria-pressed="false">
+              Full stack</button
+            ><button type="button" data-filter="python" aria-pressed="false">
+              Python</button
+            ><button type="button" data-filter="ai" aria-pressed="false">
+              AI/ML
+            </button>
+          </div>
+          <p class="sr" id="count" aria-live="polite"></p>
+          <div id="project-list" class="projects" aria-busy="true">
+            <p>Loading projects&hellip;</p>
+          </div>
+          <noscript
+            ><p>
+              Project details need JavaScript. The code is on
+              <a href="https://github.com/anureetkaur55">GitHub</a>.
+            </p></noscript
+          >
+          <p class="note">
+            Smaller exercises on GitHub:
+            <a
+              href="https://github.com/anureetkaur55/Liberary-Management-System"
+              >library management</a
+            >,
+            <a href="https://github.com/anureetkaur55/ATM-System">ATM system</a
+            >,
+            <a href="https://github.com/anureetkaur55/Dice-Roll-Game"
+              >dice game</a
+            >,
+            <a href="https://github.com/anureetkaur55/smart-data-analyzer"
+              >data analyzer</a
+            >,
+            <a href="https://github.com/anureetkaur55/Responsive-Landing-Page"
+              >landing page</a
+            >
+            and
+            <a href="https://github.com/anureetkaur55/Cafe-Delight-Menu"
+              >caf&eacute; menu</a
+            >.
+          </p>
+        </div>
+      </section>
+      <section id="experience" class="wrap" aria-labelledby="exp-title">
+        <h2 id="exp-title">Experience</h2>
+        <ol class="jobs">
+          <li class="job">
+            <p class="when">Dec 2026 to present</p>
+            <div>
+              <h3>Hackerrank Campus Ambassador</h3>
+              <p class="org">Hackerrank</p>
+              <p>Student community role on campus.</p>
+              <p class="tags">Community, communication</p>
             </div>
+          </li>
+          <li class="job">
+            <p class="when">Jun 2026 to dec 2026</p>
+            <div>
+              <h3>Campus Mantri (Campus Ambassador)</h3>
+              <p class="org">GeeksforGeeks</p>
+              <p>Student community role on campus.</p>
+              <p class="tags">Community, communication</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="when">Apr to May 2026</p>
+            <div>
+              <h3>Python Developer Intern</h3>
+              <p class="org">Yinolite Solutions</p>
+              <p>Internship in Python development.</p>
+              <p class="tags">Python</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="when">Feb 2026 to present</p>
+            <div>
+              <h3>Frontend Developer</h3>
+              <p class="org">Self-employed</p>
+              <p>
+                Responsive websites and web apps, and interfaces that connect to
+                Python backends.
+              </p>
+              <p class="tags">HTML, CSS, JavaScript, React</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="when">Oct to Nov 2025</p>
+            <div>
+              <h3>Python Developer Intern</h3>
+              <p class="org">Snestron Pvt. Ltd., remote</p>
+              <p>
+                Python automation scripts and backend services, REST API design
+                with senior developers, debugging and documentation.
+              </p>
+              <p class="tags">Python, REST APIs, debugging</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="when">Aug 2025 to May 2026</p>
+            <div>
+              <h3>Senior Coordinator</h3>
+              <p class="org">Wiztron Club, CGC University</p>
+              <p>
+                Organised technical workshops and coding events, and mentored
+                junior members in Python and web development.
+              </p>
+              <p class="tags">Leadership, coordination, mentoring</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="when">Jun 2025 to present</p>
+            <div>
+              <h3>Python Developer</h3>
+              <p class="org">Self-employed</p>
+              <p>
+                AI-powered applications, backend logic and API integrations.
+              </p>
+              <p class="tags">Python, FastAPI, AI APIs</p>
+            </div>
+          </li>
+        </ol>
+        <h3 class="sub" data-reveal>Education</h3>
+        <div class="edu">
+          <figure>
+            <img
+              src="/assets/img/college-1200.webp"
+              srcset="
+                /assets/img/college-640.webp   640w,
+                /assets/img/college-1200.webp 1200w
+              "
+              sizes="(max-width: 860px) 100vw, 520px"
+              width="1200"
+              height="800"
+              alt="CGC University Mohali academic block"
+              loading="lazy"
+            />
+            <figcaption>
+              <b>B.Tech, Robotics and Artificial Intelligence</b><br />CGC
+              University, Mohali. 2025 to 2029
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="/assets/img/school-376.webp"
+              srcset="/assets/img/school-376.webp 376w"
+              sizes="376px"
+              width="376"
+              height="134"
+              alt="RKS Senior Secondary Public School building"
+              loading="lazy"
+            />
+            <figcaption>
+              <b>Higher secondary, Science (Non-Medical), CBSE</b><br />RKS Sen.
+              Sec. Public School. Completed 2025
+            </figcaption>
+          </figure>
         </div>
-        
-        <div class="resumebtn">
-            <a href="https://acrobat.adobe.com/id/urn:aaid:sc:AP:3b8a9fad-afa8-46db-ba92-a3be3e26313c" target="_blank" class="btn"><span>Resume</span>
-                <i class="fas fa-chevron-right"></i>
-            </a>
+      </section>
+      <section id="achievements" class="wrap" aria-labelledby="ach-title">
+        <h2 id="ach-title">Achievements and community</h2>
+        <div class="glass-wrap">
+          <article class="feature" data-tilt="5">
+            <h3>HackerRank Campus Crew Ambassador</h3>
+            <p>
+              Selected for the HackerRank Campus Crew, to help students on
+              campus build coding and problem-solving habits.
+            </p>
+            <ul>
+              <li>Engaging the student developer community</li>
+              <li>Organising and promoting technical learning activities</li>
+              <li>Encouraging regular coding and problem-solving practice</li>
+              <li>Building leadership, communication and community skills</li>
+            </ul>
+            <p class="actions">
+              <a
+                class="btn light"
+                href="https://www.linkedin.com/in/anureet-kaur-grewal/"
+                target="_blank"
+                rel="noopener"
+                >View on LinkedIn</a
+              >
+            </p>
+          </article>
         </div>
-
-    </div>
-    </div>
-</section>
-<!-- about section ends -->
-
-<!-- skills section starts -->
-<section class="skills" id="skills">
-
-    <h2 class="heading"><i class="fas fa-laptop-code"></i> Skills & <span>Abilities</span></h2>
-
-    <div class="container">
-          <div class="row" id="skillsContainer">
-
-            <!-- <div class="bar">
-              <div class="info">
-                <img src="https://img.icons8.com/color/48/000000/adobe-xd.png"/>
-                <span>AdobeXD</span>
-              </div>
-            </div> -->
-
-      </div>
-</div>
-</section>
-<!-- skills section ends -->
-
-
-<!-- education section starts -->
-<section class="education" id="education">
-
-  <h1 class="heading"><i class="fas fa-graduation-cap"></i> My <span>Education</span></h1>
-
-    <p class="qoute">Education is not the learning of facts, but the training of the mind to think.</p>
-
-    <div class="box-container">
-
-    <div class="box">
-        <div class="image">
-        <img draggable="false" src="./assets/images/educat/college.jpg" alt="">
-        </div>
-        <div class="content">
-        <h3>Bachelor of Technology in Robotics and Artificial Intelligence</h3>
-        <p>CGC University | Mohali</p>
-        <h4>2025-2029 | Pursuing</h4>
-        </div>
-    </div>
-
-    <div class="box">
-      <div class="image">
-      <img draggable="false" src="./assets/images/educat/school.jpg" alt="">
-      </div>
-      <div class="content">
-      <h3> Science |Non - Medical | Higher Secondary</h3>
-      <p>RKS SEN SEC Public School | CBSE</p>
-      <h4>2024-2025 | Completed</h4>
-      </div>
-    </div>
-
-</div>
-</section>
-<!-- education section ends -->
-
-
-<!-- work project section starts -->
-<section class="work" id="work">
-
-  <h2 class="heading"><i class="fas fa-laptop-code"></i> Projects <span>Made</span></h2>
-
-  <div class="box-container">
-
-    <!-- <div class="box tilt">
-      <img draggable="false" src="./assets/images/projects/portfolio1.PNG" alt="" />
-      <div class="content">
-        <div class="tag">
-        <h3>Portfolio Website</h3>
-        </div>
-        <div class="desc">
-          <p>Personal portfolio website. Don't need much info about it, just scroll down. You're here only!</p>
-          <div class="btns">
-            <a href="#" class="btn" target="_blank"><i class="fas fa-eye"></i> View</a>
-            <a href="https://github.com/anureetkaur55" class="btn" target="_blank">Code <i class="fas fa-code"></i></a>
+        <div class="split even">
+          <ul class="events">
+            <li>
+              <b>Internal Smart India Hackathon</b
+              ><span>Participant, CGC, September 2025</span>
+            </li>
+            <li>
+              <b>TechSci Nova, National Science Day</b
+              ><span>Participant, CGC, February 2026</span>
+            </li>
+            <li>
+              <b>Hack-n-Win 3.0</b
+              ><span>Hackathon participant, CGC, March 2026</span>
+            </li>
+            <li>
+              <b>Code Crafter 3.0</b
+              ><span>Hackathon participant, CT University, April 2026</span>
+            </li>
+            <li>
+              <b>Cypherverse</b
+              ><span><b>(Rank 7 out of 145 teams)</b>Hackathon participant, CGC , August 2026</span>
+            </li>
+            <li>
+              <b>Internal Smart India Hackathon</b
+              ><span>Participant, CGC, September 2026</span>
+            </li>
+          </ul>
+          <div class="pair">
+            <figure class="photo">
+              <img
+                src="/assets/img/podium-900.webp"
+                srcset="
+                  /assets/img/podium-480.webp 480w,
+                  /assets/img/podium-900.webp 900w
+                "
+                sizes="(max-width: 860px) 50vw, 250px"
+                width="900"
+                height="1200"
+                alt="Anureet speaking at a podium"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="/assets/img/stage-1080.webp"
+                srcset="
+                  /assets/img/stage-640.webp   640w,
+                  /assets/img/stage-1080.webp 1080w
+                "
+                sizes="(max-width: 860px) 50vw, 250px"
+                width="1080"
+                height="939"
+                alt="Group of students on stage at CGC University"
+                loading="lazy"
+              />
+            </figure>
           </div>
         </div>
-      </div>
-    </div> -->
-
-</div>
-
-<div class="viewall">
-  <a href="/projects" class="btn"><span>View All</span>
-    <i class="fas fa-arrow-right"></i>
-</a>
-</div>
-
-</section>
-<!-- work project section ends -->
-
-<!-- experience section starts -->
-<section class="experience" id="experience">
-
-  <h2 class="heading"><i class="fas fa-briefcase"></i> Experience </h2>
-
-  <div class="timeline">
-
-    <div class="container right">
-      <div class="content">
-        <div class="tag">
-          <h2>Self Employed</h2>
-        </div>
-        <div class="desc">
-            <h3>Python Developer</h3>
-            <p>june 2025 - present</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="container left">
-      <div class="content">
-        <div class="tag">
-          <h2>Senior Coordinator</h2>
-        </div>
-        <div class="desc">
-            <h3>Wiztron Club | CGC</h3>
-            <p>aug 2025 - may 2026</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="container right">
-      <div class="content">
-        <div class="tag">
-          <h2>SIH Participant</h2>
-        </div>
-        <div class="desc">
-            <h3>Smart India Hackathon | CGC</h3>
-            <p>sep 2025</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="container left">
-      <div class="content">
-        <div class="tag">
-          <h2>Snestron Pvt. Ltd.</h2>
-        </div>
-        <div class="desc">
-            <h3>Python Developer | Internship</h3>
-            <p>oct 2025 - nov 2025</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="container right">
-      <div class="content">
-        <div class="tag">
-          <h2>Self Employed</h2>
-        </div>
-        <div class="desc">
-            <h3>Frontend Developer</h3>
-            <p>Feb 2026 - present</p>
-        </div>
-      </div>
-    </div>
-
-  <div class="morebtn">
-    <a href="/experience" class="btn"><span>View All</span>
-      <i class="fas fa-arrow-right"></i>
-  </a>
-  </div>
-
-</div>
-
-</section>
-<!-- experience section ends -->
-
-<!-- contact section starts -->
-<section class="contact" id="contact">
-  
-  <h2 class="heading"><i class="fas fa-headset"></i> Get in <span>Touch</span></h2>
-
-  <div class="container">
-    <div class="content">
-      <div class="image-box">
-        <img draggable="false" src="./assets/images/contact1.png" alt="">
-      </div>
-    <form id="contact-form">
-      
-      <div class="form-group">
-        <div class="field">
-          <input type="text" name="name" placeholder="Name" required>
-          <i class='fas fa-user'></i>
-        </div>
-        <div class="field">
-          <input type="text" name="email" placeholder="Email" required>
-          <i class='fas fa-envelope'></i>
-        </div>
-        <div class="field">
-          <input type="text" name="phone" placeholder="Phone">
-          <i class='fas fa-phone-alt'></i>
-        </div>
-        <div class="message">
-        <textarea placeholder="Message" name="message" required></textarea>
-        <i class="fas fa-comment-dots"></i>
-        </div>
-        </div>
-      <div class="button-area">
-        <button type="submit">
-          Submit <i class="fa fa-paper-plane"></i></button>
-      </div>
-    </form>
-  </div>
-  </div>
-</section>
-<!-- contact section ends -->
-
-
-<!-- footer section starts -->
-<section class="footer">
-
-  <div class="box-container">
-
-      <div class="box">
-          <h3>Anureet Kaur's Portfolio</h3>
-          <p>Thank you for visiting my personal portfolio website. Connect with me over socials. <br/> <br/> Keep Rising 🚀. Connect with me over live chat!</p>
-      </div>
-
-      <div class="box">
-          <h3>quick links</h3>
-          <a href="#home"><i class="fas fa-chevron-circle-right"></i> home</a>
-          <a href="#about"><i class="fas fa-chevron-circle-right"></i> about</a>
-          <a href="#skills"><i class="fas fa-chevron-circle-right"></i> skills</a>
-          <a href="#education"><i class="fas fa-chevron-circle-right"></i> education</a>
-          <a href="#work"><i class="fas fa-chevron-circle-right"></i> work</a>
-          <a href="#experience"><i class="fas fa-chevron-circle-right"></i> experience</a>
-      </div>
-
-      <div class="box">
-          <h3>contact info</h3>
-          <p> <i class="fas fa-phone"></i>+91 XXX-XXX-XXXX</p>
-          <p> <i class="fas fa-envelope"></i>grewalanu42@gmail.com</p>
-          <p> <i class="fas fa-map-marked-alt"></i>Mohali, India-140307</p>
-          <div class="share">
-
-              <a href="https://www.linkedin.com/in/anureet-kaur-grewal" class="fab fa-linkedin" aria-label="LinkedIn" target="_blank"></a>
-              <a href="https://github.com/anureetkaur55" class="fab fa-github" aria-label="GitHub" target="_blank"></a>
-              <a href="mailto:grewalanu42@gmail.com" class="fas fa-envelope" aria-label="Mail" target="_blank"></a>
-              <a href="https://t.me/Grewal-55" class="fab fa-telegram-plane" aria-label="Telegram" target="_blank"></a>
+      </section>
+      <section id="contact" class="stage-dark" aria-labelledby="contact-title">
+        <div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="wrap split even">
+          <div>
+            <h2 id="contact-title">Let's connect</h2>
+            <p>
+              For internships, collaborations or hackathon teams, get in touch.
+            </p>
+            <ul class="links">
+              <li id="email-row" hidden>
+                <span>Email</span><a id="email-link"></a>
+              </li>
+              <li>
+                <span>GitHub</span
+                ><a
+                  href="https://github.com/anureetkaur55"
+                  target="_blank"
+                  rel="noopener"
+                  >anureetkaur55</a
+                >
+              </li>
+              <li>
+                <span>LinkedIn</span
+                ><a
+                  href="https://www.linkedin.com/in/anureet-kaur-grewal/"
+                  target="_blank"
+                  rel="noopener"
+                  >anureet-kaur-grewal</a
+                >
+              </li>
+              <li>
+                <span>YouTube</span
+                ><a
+                  href="https://www.youtube.com/@codewithanu55"
+                  target="_blank"
+                  rel="noopener"
+                  >@codewithanu55</a
+                >
+              </li>
+            </ul>
+            <button type="button" id="chat" class="btn">Open live chat</button>
           </div>
+          <div>
+            <p id="no-form">
+              The message form isn't set up yet. Reach me on
+              <a
+                href="https://www.linkedin.com/in/anureet-kaur-grewal/"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn</a
+              >.
+            </p>
+            <form id="contact-form" novalidate hidden>
+              <label for="name">Name</label
+              ><input
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+                maxlength="100"
+              />
+              <label for="email">Email</label
+              ><input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+                maxlength="150"
+              />
+              <label for="message">Message</label
+              ><textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+                maxlength="3000"
+              ></textarea>
+              <input
+                type="text"
+                name="_honey"
+                class="sr"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+              <button class="btn solid" type="submit">Send message</button>
+              <p id="status" role="status" aria-live="polite"></p>
+              <p class="note">
+                Messages are delivered by the FormSubmit service.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="stage-dark">
+      <div class="wrap foot">
+        <p>Anureet Kaur, Mohali, India</p>
+        <p>
+          <a
+            href="https://www.instagram.com/anureet.kaur_55"
+            target="_blank"
+            rel="noopener"
+            >Instagram</a
+          >
+          <a href="https://t.me/Grewal_55" target="_blank" rel="noopener"
+            >Telegram</a
+          >
+          <a href="#home">Back to top</a>
+        </p>
       </div>
-  </div>
-
-  <h1 class="credit">Designed with <i class="fa fa-heart pulse"></i> by <a href="https://www.linkedin.com/in/anureet-kaur-grewal"> Anureet Kaur</a></h1>
-
-</section>
-<!-- footer section ends -->
-
-
-<!-- scroll top btn -->
-<a href="#home" aria-label="ScrollTop" class="fas fa-angle-up" id="scroll-top"></a>
-<!-- scroll back to top -->
-
-
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
-<!-- jquery cdn -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-<!-- typed.js cdn -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js" integrity="sha512-1KbKusm/hAtkX5FScVR5G36wodIMnVd/aP04af06iyQTkD17szAMGNmxfNH+tEuFp3Og/P5G32L1qEC47CZbUQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-<!-- particle.js links -->
-<script src="./assets/js/particles.min.js"></script>
-<script src="./assets/js/app.js"></script>
-
-<!-- vanilla tilt.js links -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js" integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-<!-- scroll reveal anim -->
-<script src="https://unpkg.com/scrollreveal"></script>
-
-<script
-      type="text/javascript"
-      src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"
-    ></script>
-
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
-
-<script src="./assets/js/script.js"></script>
-<!--Start of Tawk.to Script-->
-<script type="text/javascript">
-var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-(function(){
-var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-s1.async=true;
-s1.src='https://embed.tawk.to/6a2efd698796641d45c00380/1jr3orq0m';
-s1.charset='UTF-8';
-s1.setAttribute('crossorigin','*');
-s0.parentNode.insertBefore(s1,s0);
-})();
-</script>
-<!--End of Tawk.to Script-->
-</body>
+    </footer>
+    <dialog id="case" aria-labelledby="case-title"></dialog>
+  </body>
 </html>

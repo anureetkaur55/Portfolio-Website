@@ -1,74 +1,28 @@
-# 🌟 Personal Portfolio Website
+# Anureet Kaur, developer portfolio
 
-Welcome to my personal portfolio website! This portfolio showcases my projects, technical skills, achievements, education, and experience in Web Development, Python Programming, and Artificial Intelligence.
+Static site: HTML, CSS and vanilla JavaScript modules, with no build step. The hero uses a trimmed copy of [three.js](https://threejs.org) (MIT) in `assets/vendor/`; `assets/js/scene.js` is the scene.
 
-**https://portfolio-website-zeta-puce-78.vercel.app/**
+## Run locally
 
-## 🚀 Features
+    python3 -m http.server 8000
 
-* Responsive and modern user interface
-* About Me section
-* Skills showcase
-* Education timeline
-* Project portfolio with category filters
-* Experience section
-* Contact section
-* Smooth animations and interactive design
+Open http://localhost:8000.
 
-## 🛠️ Technologies Used
+## Edit content
 
-### Frontend
+| What | Where |
+| --- | --- |
+| Projects and case studies | `projects/projects.json` |
+| All other text | `index.html` |
+| Colours, type, spacing | tokens at the top of `assets/css/site.css` |
+| Contact address | `assets/js/config.js` |
 
-* HTML5
-* CSS3
-* JavaScript
-* jQuery
+Original photos and artwork are in `assets/images/`. Resized copies used by the site are in `assets/img/`.
 
-### Tools & Platforms
+## Contact form
 
-* Git
-* GitHub
-* VS Code
+Set `CONTACT_EMAIL` in `assets/js/config.js`. Messages then go through [FormSubmit](https://formsubmit.co). After deploying, send one test message and click the activation link that arrives by email.
 
-## 📂 Project Categories
+## Fonts
 
-### Frontend Projects
-
-* Responsive Landing Page
-* Cafe Delight Menu
-* Advanced Virtual Electrical Lab
-* CareTrack
-
-### Python Projects
-
-* Library Management System
-* ATM System
-* Dice Roll Game
-* Smart Data Analyzer
-
-### AI Projects
-
-* Voice Assistant
-* Gesture Control AI
-
-## 📸 Portfolio Highlights
-
-This portfolio serves as a central hub for all my work, including:
-
-* Web Development Projects
-* Python Applications
-* AI & Computer Vision Projects
-* Academic and Personal Projects
-
-## 🎯 Purpose
-
-The goal of this portfolio is to showcase my technical journey, projects, and continuous learning in software development and emerging technologies.
-
-## 🔗 Connect With Me
-
-* GitHub: https://github.com/anureetkaur55
-* LinkedIn: www.linkedin.com/in/anureet-kaur-grewal
-
----
-
-⭐ If you like this portfolio, feel free to give it a star!
+Bricolage Grotesque and Instrument Sans (SIL Open Font License), self-hosted in `assets/fonts/`.

@@ -1,113 +1,71 @@
 [
-  {
-  "name": "AI Study Buddy",
-  "desc": "Multi-agent academic hub powered by FastAPI and Google AI. Features Tutor, Quiz, Study Planner, and Progress Tracking agents to help students learn smarter from uploaded notes and study materials.",
-  "image": "aistudybuddy",
-  "category": "ai",
-  "links": {
-    "view": "https://ai-study-buddy-h1i5.onrender.com/",
-    "code": "https://github.com/anureetkaur55/AI-Study-Buddy"
-  }
-},
-  {
-    "name": "Responsive Landing Page",
-    "desc": "Modern responsive landing page built with HTML, CSS, and JavaScript featuring smooth animations, mobile navigation, and a clean user interface.",
-    "image": "landingpage",
-    "category": "frontend",
-    "links": {
-      "view": "#",
-      "code": "https://github.com/anureetkaur55/Responsive-Landing-Page"
-    }
-  },
-  {
-    "name": "Cafe Delight Menu",
-    "desc": "A simple and elegant café menu website built using HTML and CSS with organized menu sections and aesthetic design.",
-    "image": "cafedelight",
-    "category": "frontend",
-    "links": {
-      "view": "#",
-      "code": "https://github.com/anureetkaur55/Cafe-Delight-Menu"
-    }
-  },
-  {
-    "name": "Advanced Virtual Electrical Lab",
-    "desc": "Interactive web-based electrical circuit simulator with real-time visualization, fuse protection, and animated user interface.",
-    "image": "electricalLab",
-    "category": "frontend",
-    "links": {
-      "view": "#",
-      "code": "https://github.com/anureetkaur55/Advanced-Virtual-Electrical-Lab"
-    }
-  },
-  {
-    "name": "CareTrack",
-    "desc": "Smart health monitoring application that helps users perform basic health checkups, generate reports, and access emergency assistance.",
-    "image": "caretrack",
-    "category": "frontend",
-    "links": {
-      "view": "#",
-      "code": "https://github.com/anureetkaur55/CARETRACK"
-    }
-  },
-  {
-    "name": "Library Management System",
-    "desc": "Python-based library management system for book cataloging, issue-return tracking, and user management.",
-    "image": "librarymanagement",
-    "category": "python",
-    "links": {
-      "view": "#",
-      "code": "https://github.com/anureetkaur55/Liberary-Management-System"
-    }
-  },
-  {
-    "name": "ATM System",
-    "desc": "Menu-driven ATM application developed in Python supporting deposits, withdrawals, balance inquiries, and transaction history.",
-    "image": "atmsystem",
-    "category": "python",
-    "links": {
-      "view": "#",
-      "code": "https://github.com/anureetkaur55/ATM-System"
-    }
-  },
-  {
-    "name": "Dice Roll Game",
-    "desc": "A Python-based dice rolling game built with modular functions and menu-driven architecture for clean code organization.",
-    "image": "diceroll",
-    "category": "python",
-    "links": {
-      "view": "#",
-      "code": "https://github.com/anureetkaur55/Dice-Roll-Game"
-    }
-  },
-  {
-    "name": "Smart Data Analyzer",
-    "desc": "Python application for analyzing datasets, generating insights, and processing structured data efficiently.",
-    "image": "dataanalyzer",
-    "category": "python",
-    "links": {
-      "view": "#",
-      "code": "https://github.com/anureetkaur55/smart-data-analyzer"
-    }
-  },
-  {
-    "name": "NYRA AI Voice Assistant",
-    "desc": "Nyra, an AI-powered Voice Assistant that combines speech recognition, AI, and modern web development into one interactive application.",
-    "image": "voiceassistant",
-    "category": "ai",
-    "links": {
-      "view": "https://nyra-voice-assistant.onrender.com/",
-      "code": "https://github.com/anureetkaur55/Nyra---Voice-Assistant"
-    }
-  },
-  {
-    "name": "Gesture Control AI",
-    "desc": "Computer vision project using OpenCV and MediaPipe to control volume, scrolling, and navigation through hand gestures.",
-    "image": "gesturecontrol",
-    "category": "ai",
-    "links": {
-      "view": "#",
-      "code": "https://github.com/anureetkaur55/Gesture-Control-AI"
-    }
-  }
+ {"slug":"ai-study-buddy","name":"AI Study Buddy","featured":true,"categories":["fullstack","python","ai"],
+  "summary":"Upload your notes, then work through them with four AI agents: tutor, quiz, study planner and progress.",
+  "problem":"Revision material sits in PDFs, while questions, self-testing and planning happen somewhere else.",
+  "what":["Answers questions using the uploaded study material as context","Generates multiple-choice questions, short answers and flashcards","Builds a day-by-day plan from the exam date, hours available and topics","Tracks quiz scores and completed topics"],
+  "how":"An HTML, CSS and JavaScript front end calls a FastAPI backend. PDF text is extracted with pypdf, the agents run on Google's Antigravity SDK with Gemini, and data is stored in a local JSON file.",
+  "limits":"AI answers can be wrong, so check them against your notes. Storage is a single JSON file, with no user accounts.",
+  "role":"Personal project: agents, FastAPI backend and web front end.",
+  "stack":["Python","FastAPI","Google Antigravity SDK","Gemini","JavaScript"],
+  "links":{"code":"https://github.com/anureetkaur55/AI-Study-Buddy","live":"https://ai-study-buddy-h1i5.onrender.com/","video":"https://youtu.be/BUebXKe0h_M"},
+  "image":{"name":"studybuddy","widths":[640,939],"width":939,"height":736,"alt":"AI Study Buddy project poster showing its four agents"}},
+ {"slug":"water-early-warning","name":"AI Water Contamination Early-Warning System","featured":true,"status":"Prototype in development","categories":["ai"],
+  "summary":"An IoT and machine-learning student project that aims to flag unusual drinking-water readings so they can be tested properly.",
+  "problem":"Laboratory testing is periodic. A change in water quality between two tests can go unnoticed.",
+  "what":["Designed to read pH, total dissolved solids, turbidity and temperature with an ESP32","Planned dashboard with current values, history and warnings","Planned classifier (Random Forest or SVM) to label readings normal or potentially abnormal"],
+  "how":"Sensors feed an ESP32, which sends readings over Wi-Fi to a backend and database for a classifier and dashboard. This is the design. The code is not published and the model has no measured results.",
+  "limits":"Educational prototype, not a validated testing instrument. It does not detect bacteria, viruses, heavy metals or pesticides, and it cannot certify water as safe. Laboratory testing is still required.",
+  "role":"One of a four-member Engineering Clinics team at CGC University.",
+  "stack":["ESP32","pH, TDS, turbidity and temperature sensors","Python and scikit-learn (planned)"],
+  "links":{},"diagram":true},
+ {"slug":"filesure-cin-checker","name":"FileSure CIN Checker","featured":true,"categories":["frontend"],
+  "summary":"Checks and decodes up to 500 Indian company (CIN) and LLP (LLPIN) identifiers at once, in the browser.",
+  "problem":"Checking identifier formats one by one is slow, and a plain pass or fail does not say which part is wrong.",
+  "what":["Returns Valid, Needs review or Invalid, and names the segment that failed","Decodes listing status, state, year and company class","Flags duplicates, with filters and search","Exports results to CSV"],
+  "how":"React and Vite. Validation logic sits in its own layer, separate from the interface, and is covered by Vitest tests. Nothing is uploaded.",
+  "limits":"A take-home assignment prototype, not an official FileSure product. It checks structure only, not whether a company is registered or active.",
+  "role":"Built as a take-home assignment with AI assistance. The AI log is in the repository.",
+  "stack":["React","Vite","JavaScript","Tailwind CSS","Vitest","Vercel"],
+  "links":{"code":"https://github.com/anureetkaur55/filesure-cin-checker","live":"https://filesure-cin-checker-kappa.vercel.app/"},
+  "image":{"name":"filesure","widths":[640,1200],"width":1200,"height":900,"alt":"CIN Checker showing sample identifiers and a results summary"}},
+ {"slug":"nyra","name":"Nyra voice assistant","categories":["fullstack","ai"],
+  "summary":"A web voice assistant that listens, replies aloud and answers with OpenAI or Hugging Face models.",
+  "problem":"Asking quick questions and running searches without typing.",
+  "what":["Speech input and spoken replies in the browser","AI answers from OpenAI or Hugging Face","Wikipedia search, YouTube and Google commands, and the time"],
+  "how":"A web front end using the browser speech APIs, with a Node.js backend that keeps API keys on the server. An earlier Python version runs in the terminal.",
+  "limits":"Speech recognition depends on browser support.",
+  "role":"Personal project.",
+  "stack":["JavaScript","Node.js","Web Speech API","OpenAI API","Hugging Face"],
+  "links":{"code":"https://github.com/anureetkaur55/Nyra---Voice-Assistant","live":"https://nyra-voice-assistant.onrender.com/","Python version":"https://github.com/anureetkaur55/Voice-Assistant"},
+  "image":{"name":"nyra","widths":[640,1200],"width":1536,"height":1024,"alt":"Nyra voice assistant project poster"}},
+ {"slug":"gesture-control","name":"Gesture Control AI","categories":["python","ai"],
+  "summary":"Control volume, scrolling and left or right navigation with hand movements in front of a webcam.",
+  "problem":"Using a computer without touching it.",
+  "what":["Tracks hand landmarks in real time","Changes volume from the thumb to index finger distance","Scrolls and navigates from index finger movement"],
+  "how":"OpenCV reads the camera, MediaPipe finds 21 hand landmarks, and PyAutoGUI sends the key and scroll events.",
+  "limits":"Volume control uses a Windows audio library. Gestures are fixed distance thresholds, not a custom-trained model.",
+  "role":"Personal project.",
+  "stack":["Python","OpenCV","MediaPipe","PyAutoGUI"],
+  "links":{"code":"https://github.com/anureetkaur55/Gesture-Control-AI"},
+  "image":{"name":"gesture","widths":[250],"width":250,"height":202,"alt":"Webcam window with hand landmarks drawn over a raised hand","contain":true}},
+ {"slug":"caretrack","name":"CareTrack","categories":["fullstack","frontend"],
+  "summary":"A health check-up prototype: record your details, pick symptoms and get a report.",
+  "problem":"Early symptoms are easy to ignore and hard to summarise for a doctor.",
+  "what":["Profile and symptom selection pages","Matches selected symptoms against a condition list","Generates a report"],
+  "how":"HTML, CSS and JavaScript pages with browser storage, plus a small Express and MongoDB service run locally.",
+  "limits":"A student prototype, not medical advice or diagnosis. It needs the local database service to produce results.",
+  "role":"Team leader of AlphaX, a two-person team.",
+  "stack":["HTML","CSS","JavaScript","Express","MongoDB"],
+  "links":{"code":"https://github.com/anureetkaur55/CARETRACK"},
+  "image":{"name":"caretrack","widths":[640,1200],"width":1902,"height":926,"alt":"CareTrack home page"}},
+ {"slug":"virtual-electrical-lab","name":"Virtual Electrical Lab","categories":["frontend"],
+  "summary":"Add a battery, resistor, lamp and fuse in the browser and watch voltage and current change.",
+  "problem":"Trying circuit ideas without lab hardware.",
+  "what":["Set battery voltage, resistance, load and fuse rating","Live voltage and current readings","Fuse protection and an experiment history"],
+  "how":"A single HTML page with CSS and JavaScript.",
+  "limits":"A simplified teaching simulation.",
+  "role":"Personal project.",
+  "stack":["HTML","CSS","JavaScript"],
+  "links":{"code":"https://github.com/anureetkaur55/Advanced-Virtual-Electrical-Lab"},
+  "image":{"name":"lab","widths":[640,1200],"width":1797,"height":887,"alt":"Virtual electrical lab with battery, resistor, lamp and fuse controls"}}
 ]
-

@@ -1,10 +1,8 @@
 # Anureet Kaur | Developer Portfolio
 
-\<p align="center">   \<img src="assets/img/og.jpg" alt="Anureet Kaur Portfolio Preview" width="100%"> \</p>
-
-\<h3 align="center">Building Digital Experiences at the Intersection of Development, AI & Creativity.\</h3>
-
-\<p align="center">   \<a href="[https://portfolio-website-zeta-puce-78.vercel.app/](https://portfolio-website-zeta-puce-78.vercel.app/)">Live Portfolio\</a> •   \<a href="[https://github.com/anureetkaur55](https://github.com/anureetkaur55)">GitHub\</a> •   \<a href="[https://www.linkedin.com/in/anureet-kaur-grewal/](https://www.linkedin.com/in/anureet-kaur-grewal/)">LinkedIn\</a> \</p>
+LIVE : https://portfolio-website-zeta-puce-78.vercel.app
+GITHUB : https://github.com/anureetkaur55
+LINKEDIN : https://www.linkedin.com/in/anureet-kaur-grewal
 
 ---
 
